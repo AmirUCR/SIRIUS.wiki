@@ -1,7 +1,7 @@
 # Instructions
 There are two ways to run SIRIUS. First, on the command line, pass your protein sequences as the first argument, and the desired number of gene sequences second. For example:
 
-`./sirius MVTGGASK 6`
+`./sirius ALLESTERNE 6`
 
 When finished, a new folder will be created by the name "sirius_out" inside of which there will be two text files. The `sequences` file contains your designed gene sequences. The `length_counts` file contains sorted fragment lengths and their number of occurrences within pairs of sequences. You may supply `--quiet=true`, for example `./sirius MVTGGASK 6 --quiet=true` to suppress all SIRIUS messages. 
 
