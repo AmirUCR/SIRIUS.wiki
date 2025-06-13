@@ -7,4 +7,4 @@ When finished, a new folder will be created by the name "sirius_out" inside of w
 
 The second way to run SIRIUS is by simply running the program with `./sirius` which will then prompt you to input your protein and number of desired sequences.
 
-SIRUS does not replace/overwrite your previous results. New outputs will have a counter added to the end of the folder name.
+SIRIUS does not replace/overwrite your previous results. New outputs will have a counter added to the end of the folder name.
