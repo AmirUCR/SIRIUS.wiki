@@ -9,4 +9,4 @@ The second way to run SIRIUS is by simply running the program interactively with
 
 SIRIUS does not replace/overwrite your previous results. New outputs will have a counter added to the end of the folder name.
 
-Proceed to basic settings to discover more settings.
+Proceed to basic settings to discover more.
