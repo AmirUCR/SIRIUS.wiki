@@ -1,5 +1,5 @@
 # A Simple Constellation of Genes
-There are three ways to run SIRIUS. The simplest is via the command line. Pass your protein sequences as the first argument, and the desired number of gene sequences second. For example:
+There are three ways to run SIRIUS. The first simplest is via the command line. Pass your protein sequences as the first argument, and the desired number of gene sequences second. For example:
 
 `./sirius MALEEINENSTERN 6`
 
