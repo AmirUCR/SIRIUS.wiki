@@ -1,1 +1,1 @@
-Go back to [Code](https://github.com/AmirUCR/SIRIUS/)
+Go to [2. Tutorial (Basic Settings)](https://github.com/AmirUCR/SIRIUS/wiki/2.-Tutorial-(Basic-Settings)), [3. Tutorial (Advanced Settings)](https://github.com/AmirUCR/SIRIUS/wiki/3.-Tutorial-(Advanced-Settings)), [Wiki Home](https://github.com/AmirUCR/SIRIUS/wiki), or [Code](https://github.com/AmirUCR/SIRIUS/)
