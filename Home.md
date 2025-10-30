@@ -1,7 +1,10 @@
+# First Flight
+Install SIRIUS with `pip install sirius-bio` and check everything works `sirius --help`
+
 # A Simple Constellation of Genes
 There are two ways to run SIRIUS. The first simplest is via the command line with flags. Pass your protein sequences as the first argument, and then `-n` and the desired number of gene sequences. For example:
 
-`./sirius MALEEINENSTERN -n 6`
+`sirius MALEEINENSTERN -n 6`
 
 When finished, a new folder will be created by the name "sirius_out" inside of which there will be three text files:
 - The `sequences` file contains your designed gene sequences
