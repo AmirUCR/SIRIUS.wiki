@@ -1,6 +1,9 @@
 # First Flight
 Install SIRIUS with `pip install sirius-bio` and check everything works `sirius --help`
 
+# Splashdown
+Should you wish to uninstall SIRIUS, before uninstalling, run `sirius --purge-cache` (or after uninstall: `rm -rf ~/.cache/sirius`) to remove the cached Python 2.7 environment. Then, run `pip uninstall sirius-bio`
+
 # A Simple Constellation of Genes
 There are two ways to run SIRIUS. The first simplest is via the command line with flags. Pass your protein sequences as the first argument, and then `-n` and the desired number of gene sequences. For example:
 
