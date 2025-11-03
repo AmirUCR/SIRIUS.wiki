@@ -1,5 +1,8 @@
 # First Flight
-Install SIRIUS with `pip install sirius-bio` and check everything works `sirius --help`
+Install SIRIUS with `pip install sirius-bio` and check everything works `sirius --help` 
+
+SIRIUS is compiled for Python 3.10.0+ and
+was developed to work with the following Linux distros: ALT Linux 10+, RHEL 9+, Debian 11+, Fedora 34+, Mageia 8+, Photon OS 3.0 with updates, and Ubuntu 21.04+
 
 # Splashdown
 Should you wish to uninstall SIRIUS, before uninstalling, run `sirius --purge-cache` (or after uninstall: `rm -rf ~/.cache/sirius`) to remove the cached Python 2.7 environment (which SIRIUS unpacks to use a dependency GeneDiversifier). Then, run `pip uninstall sirius-bio -y`
