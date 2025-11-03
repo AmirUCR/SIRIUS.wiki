@@ -4,7 +4,7 @@ Install SIRIUS with `pip install sirius-bio` and check everything works `sirius 
 SIRIUS was developed to work with Python 3.10.0+ and the following Linux distros: ALT Linux 10+, RHEL 9+, Debian 11+, Fedora 34+, Mageia 8+, Photon OS 3.0 with updates, and Ubuntu 21.04+
 
 # Splashdown
-Should you wish to uninstall SIRIUS, before uninstalling, run `sirius --purge-cache` (or after uninstall: `rm -rf ~/.cache/sirius`) to remove the cached Python 2.7 environment (which SIRIUS unpacks to use a dependency GeneDiversifier). Then, run `pip uninstall sirius-bio -y`
+Should you wish to uninstall SIRIUS, before uninstalling, run `sirius --purge-cache` (or after uninstall: `rm -rf ~/.cache/sirius`) to remove the cached Python 2.7 environment (which SIRIUS unpacks to use the dependency GeneDiversifier). Then, run `pip uninstall sirius-bio -y`
 
 # A Simple Constellation of Genes
 There are two ways to run SIRIUS. The first and simplest is via the command line with flags. Pass your protein sequences as the first argument, then `-n`, and the desired number of gene sequences. For example:
