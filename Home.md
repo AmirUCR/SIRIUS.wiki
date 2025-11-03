@@ -20,6 +20,8 @@ The second way to run SIRIUS is by simply running the program interactively with
 
 SIRIUS does not replace/overwrite your previous results. New outputs will have a counter added to the end of the folder name.
 
+To programmatically download the protein sequences of the seven genes provided in the publication, see and run [download_seq.ipynb](https://github.com/AmirUCR/SIRIUS/blob/master/download_seq.ipynb)
+
 ---
 
 Proceed to [basic settings](https://github.com/AmirUCR/SIRIUS/wiki/2.-Tutorial-(Basic-Settings)) to discover more.
