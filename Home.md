@@ -1,14 +1,14 @@
 # First Flight
+SIRIUS was developed to work with Python 3.10.0+ and the following Linux distros: ALT Linux 10+, RHEL 9+, Debian 11+, Fedora 34+, Mageia 8+, Photon OS 3.0 with updates, and Ubuntu 21.04+ - SIRIUS is available on [PyPI](https://pypi.org/project/sirius-bio/)
+
 Install SIRIUS with `pip install sirius-bio` and check everything works `sirius --help`
 
-SIRIUS was developed to work with Python 3.10.0+ and the following Linux distros: ALT Linux 10+, RHEL 9+, Debian 11+, Fedora 34+, Mageia 8+, Photon OS 3.0 with updates, and Ubuntu 21.04+ - SIRIUS is available on [PyPI](https://pypi.org/project/sirius-bio/)
+For a demo run, do `sirius` to run in interactive mode. Press Enter for all prompts to use defaults for all inputs, and check your results under `sirius_output/`.
 
 # Splashdown
 Should you wish to uninstall SIRIUS, before uninstalling, run `sirius --purge-cache` (or after uninstall: `rm -rf ~/.cache/sirius`) to remove the cached Python 2.7 environment (which SIRIUS unpacks to use the dependency GeneDiversifier). Then, run `pip uninstall sirius-bio -y`
 
 # A Simple Constellation of Genes
-For a demo run, do `sirius` to run in interactive mode. Press Enter for all prompts to use defaults for all inputs, and check your results under `sirius_output/`.
-
 There are two ways to run SIRIUS. The first and simplest is via the command line with flags. Pass your protein sequences as the first argument, then `-n`, and the desired number of gene sequences. For example:
 
 `sirius MALEEINENSTERN -n 6`
